@@ -19,9 +19,11 @@ Vellore Institute of Technology (VIT), Chennai, India
 
 ## About
 
-I am a mathematician and Assistant Professor with over five years of teaching experience, currently completing my PhD at VIT Chennai.
-
-Outbreak data is noisy, populations are connected, and forecasts are only useful when their uncertainty is known. My research addresses these three challenges together, using mathematical and computational methods to understand complex epidemic dynamics.
+I am a mathematician and Assistant Professor with over five years of teaching experience, currently completing my PhD at VIT Chennai, and I seek a faculty position where I can advance network-based epidemic modelling and uncertainty-aware forecasting while teaching mathematics through real-world problems.
+		
+Outbreak data is noisy, populations are connected, and forecasts are only useful when their uncertainty is known. My doctoral thesis, Data-Driven Parameter Estimation Techniques for Networked Epidemic Models with Noise-Induced Transmission Rate, addresses this directly. I model population mobility through graph Laplacian diffusion in stochastic SIR/SEIR models and estimate their parameters using the Joint Extended Kalman Filter, LS-SVM, and Sequential Monte Carlo Bayesian inference, producing COVID-19 forecasts with quantified uncertainty.
+		
+In the classroom, I connect abstract mathematics to real-world problems, build students' analytical and problem-solving skills, and bring current research into curriculum design to inspire further study. I look forward to mentoring students and junior researchers, collaborating across mathematics, data science, and public health, and contributing to the research growth of my institution.
 
 ## Doctoral Research
 
